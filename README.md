@@ -1,3 +1,4 @@
+```text
 desesperanza-mx/
 ├── data/
 │   ├── raw/                   # Archivos originales (Excel, CSV) de INEGI/CONAPO
@@ -15,3 +16,4 @@ desesperanza-mx/
 ├── .gitignore
 ├── README.md
 └── requirements.txt
+```
